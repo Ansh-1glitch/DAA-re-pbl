@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "citizen_name": "Ramesh Kumar",
+    "category": "Road",
+    "description": "Large pothole near Sector 5 market",
+    "location_node": 2,
+    "urgency": 8,
+    "timestamp": 1718000000,
+    "status": "Pending"
+  },
+  {
+    "id": 2,
+    "citizen_name": "Priya Sharma",
+    "category": "Water",
+    "description": "No water supply since 2 days",
+    "location_node": 4,
+    "urgency": 9,
+    "timestamp": 1718003600,
+    "status": "Pending"
+  },
+  {
+    "id": 3,
+    "citizen_name": "Amit Singh",
+    "category": "Electricity",
+    "description": "Streetlight not working",
+    "location_node": 1,
+    "urgency": 4,
+    "timestamp": 1718007200,
+    "status": "Resolved"
+  },
+  {
+    "id": 4,
+    "citizen_name": "Sunita Devi",
+    "category": "Road",
+    "description": "Broken divider causing traffic",
+    "location_node": 3,
+    "urgency": 6,
+    "timestamp": 1718010800,
+    "status": "Pending"
+  },
+  {
+    "id": 5,
+    "citizen_name": "Vikram Rao",
+    "category": "Garbage",
+    "description": "Garbage not collected for a week",
+    "location_node": 0,
+    "urgency": 5,
+    "timestamp": 1718014400,
+    "status": "Pending"
+  },
+  {
+    "id": 6,
+    "citizen_name": "ansh",
+    "category": "Road",
+    "description": "hbjh",
+    "location_node": 0,
+    "urgency": 5,
+    "timestamp": 1781299336,
+    "status": "Pending"
+  },
+  {
+    "id": 7,
+    "citizen_name": "ansh",
+    "category": "Garbage",
+    "description": "heyyy",
+    "location_node": 4,
+    "urgency": 7,
+    "timestamp": 1781300804,
+    "status": "Resolved"
+  },
+  {
+    "id": 8,
+    "citizen_name": "ansh",
+    "category": "Electricity",
+    "description": "heyy",
+    "location_node": 2,
+    "urgency": 5,
+    "timestamp": 1781301624,
+    "status": "Pending"
+  }
+]

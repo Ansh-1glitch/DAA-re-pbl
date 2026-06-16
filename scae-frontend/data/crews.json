@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Crew Alpha", "specialty": "Road", "profit_per_job": 20, "deadline_days": 2, "available": true},
+  {"id": 2, "name": "Crew Beta", "specialty": "Water", "profit_per_job": 15, "deadline_days": 2, "available": true},
+  {"id": 3, "name": "Crew Gamma", "specialty": "Electricity", "profit_per_job": 10, "deadline_days": 1, "available": true},
+  {"id": 4, "name": "Crew Delta", "specialty": "Garbage", "profit_per_job": 5, "deadline_days": 3, "available": true},
+  {"id": 5, "name": "Crew Epsilon", "specialty": "General", "profit_per_job": 1, "deadline_days": 3, "available": true}
+]

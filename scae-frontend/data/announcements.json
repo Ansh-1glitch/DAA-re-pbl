@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Water Supply Maintenance", "priority": 9, "date": "2026-06-13", "content": "Water supply will be disrupted in Sector 4 from 10AM-2PM for pipeline repair."},
+  {"id": 2, "title": "Road Closure Notice", "priority": 7, "date": "2026-06-14", "content": "Main road near Sector 2 will be closed for repaving work."},
+  {"id": 3, "title": "Community Health Camp", "priority": 4, "date": "2026-06-15", "content": "Free health checkup camp at City Hall, all citizens welcome."},
+  {"id": 4, "title": "Tree Plantation Drive", "priority": 2, "date": "2026-06-16", "content": "Join us for a tree plantation drive in Sector 1 park."}
+]

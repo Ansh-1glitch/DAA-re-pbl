@@ -1,0 +1,11 @@
+{
+  "num_nodes": 5,
+  "node_names": ["City Hall (HQ)", "Sector 1", "Sector 2", "Sector 3", "Sector 4"],
+  "adjacency_matrix": [
+    [0, 4, 0, 0, 8],
+    [4, 0, 8, 0, 0],
+    [0, 8, 0, 7, 0],
+    [0, 0, 7, 0, 9],
+    [8, 0, 0, 9, 0]
+  ]
+}

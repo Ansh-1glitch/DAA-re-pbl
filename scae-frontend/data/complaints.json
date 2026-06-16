@@ -7,7 +7,7 @@
     "location_node": 2,
     "urgency": 8,
     "timestamp": 1718000000,
-    "status": "Pending"
+    "status": "Resolved"
   },
   {
     "id": 2,
@@ -77,6 +77,16 @@
     "location_node": 2,
     "urgency": 5,
     "timestamp": 1781301624,
+    "status": "Pending"
+  },
+  {
+    "id": 9,
+    "citizen_name": "ansh",
+    "category": "Garbage",
+    "description": "gargage is too much",
+    "location_node": 3,
+    "urgency": 6,
+    "timestamp": 1781646569,
     "status": "Pending"
   }
 ]
